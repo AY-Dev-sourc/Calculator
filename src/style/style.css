@@ -1,0 +1,160 @@
+/* deafault theme */
+:root{
+    /* Backgrounds */
+    --MainBG : hsl(222, 26%, 31%);
+    --ToggleBG : hsl(223, 31%, 20%);
+    --KeyPadBG : hsl(223, 31%, 20%);
+    --ScreenBG : hsl(224, 36%, 15%);
+
+    /* Keys */
+    --KeyBG1 : hsl(225, 21%, 49%);
+    --KeyShadow1 : hsl(224, 28%, 35%);
+
+    --KeyBG2 : hsl(6, 63%, 50%);
+    --KeyShadow2 : hsl(6, 70%, 34%);
+
+    --KeyBG3 : hsl(0, 0%, 90%);
+    --KeyShadow3 : hsl(28, 16%, 65%);
+
+    /* Text */
+    --Text1: hsl(0, 100%, 100%);
+    --BTNText: hsl(224, 36%, 15%);
+    --Text_Del-Res: hsl(0, 100%, 100%);
+    --EqualText: hsl(0, 100%, 100%);
+}
+/* theme 2 */
+.theme-2{
+    /* Backgrounds */
+    --MainBG : hsl(0, 0%, 90%);
+    --ToggleBG : hsl(0, 5%, 81%);
+    --KeyPadBG : hsl(0, 5%, 81%);
+    --ScreenBG : hsl(0, 0%, 93%);
+
+    /* Keys */
+    --KeyBG1 : hsl(185, 42%, 37%);
+    --KeyShadow1 : hsl(185, 58%, 25%);
+
+    --KeyBG2 : hsl(25, 98%, 40%);
+    --KeyShadow2 : hsl(25, 99%, 27%);
+
+    --KeyBG3 : hsl(0, 0%, 90%);
+    --KeyShadow3 : hsl(35, 11%, 61%);
+
+    /* Text */
+    --Text1: hsl(224, 36%, 15%);
+    --BTNText: hsl(224, 36%, 15%);
+    --Text_Del-Res: hsl(0, 100%, 100%);
+    --EqualText: hsl(0, 100%, 100%);
+}
+
+/* theme 3 */
+.theme-3{
+    /* Backgrounds */
+    --MainBG : hsl(268, 75%, 9%);
+    --ToggleBG : hsl(268, 71%, 12%);
+    --KeyPadBG : hsl(268, 71%, 12%);
+    --ScreenBG : hsl(268, 71%, 12%);
+
+    /* Keys */
+    --KeyBG1 : hsl(281, 89%, 26%);
+    --KeyShadow1 : hsl(285, 91%, 52%);
+
+    --KeyBG2 : hsl(176, 100%, 44%);
+    --KeyShadow2 : hsl(177, 92%, 70%);
+
+    --KeyBG3 : hsl(268, 47%, 21%);
+    --KeyShadow3 : hsl(290, 70%, 36%);
+
+    /* Text */
+    --Text1: hsl(52, 100%, 62%);
+    --BTNText: hsl(52, 100%, 62%);
+    --Text_Del-Res: hsl(0, 100%, 100%);
+    --EqualText: hsl(198, 20%, 13%);
+}
+body{
+    background-color: var(--MainBG);
+}
+.header>h1{
+    color: var(--Text1);
+    font-weight: 700;
+    font-size: 2.2rem;
+}
+.theme>p{
+    color: var(--Text1);
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+.theme-numbers{
+    color:  var(--Text1);
+    font-weight: 700;
+    font-size: 0.75rem;
+}
+.slider{
+    position: relative;
+    background-color: var(--ToggleBG);
+    width: 4em;
+    height: 1.4em;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.btn-toggle{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 3px;
+    left: 4px;
+    border-radius: 50%;
+    background-color: var(--KeyBG2);
+    transition: top 0.5s ease,left 0.5s ease,background-color 0.2s linear;
+}
+.calculator{
+    border-radius: 10px;
+}
+.output{
+    height: 5em;
+    color: var(--Text1);
+    background-color: var(--ScreenBG);
+    border-radius: 10px;
+}
+.output>p{
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: end;
+    overflow-x: auto;
+}
+.grid-btns{
+    background-color: var(--KeyPadBG);
+    border-radius: 8px;
+}
+.btn{
+    height: 60px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--KeyBG3);
+    box-shadow: 0 5px 0 var(--KeyShadow3);
+    font-weight: 700;
+    font-size: 2rem;
+    color: var(--BTNText);
+    cursor: pointer;
+    transition: transform 0.2s linear, background-color 0.4s ease;
+}
+.btn-del,.btn-reset{
+    background-color: var(--KeyBG1);
+    box-shadow: 0 5px 0 var(--KeyShadow1);
+    font-size: 24px;
+    color: var(--Text_Del-Res);
+}
+.btn-equal{
+    background-color: var(--KeyBG2);
+    box-shadow: 0 5px 0 var(--KeyShadow2);
+    color: var(--EqualText);
+}
+
+
+@media screen and (min-width:50em) {
+    .btn{
+        height: 50px;
+    }
+}
+

@@ -1,0 +1,43 @@
+/* deafault theme */
+:root{
+    /* Keys */
+    --KeyBGHover1 : hsl(225, 21%, 59%);
+
+    --KeyBGHover2 : hsl(6, 63%, 60%);
+
+    --KeyBGHover3 : hsl(0, 0%, 100%);
+}
+/* theme 2 */
+.theme-2{
+    /* Keys */
+    --KeyBGHover1 : hsl(185, 42%, 47%);
+
+    --KeyBGHover2 : hsl(25, 98%, 50%);
+
+    --KeyBGHover3 : hsl(0, 0%, 100%);
+}
+
+/* theme 3 */
+.theme-3{
+    /* Keys */
+    --KeyBGHover1 : hsl(281, 89%, 36%);
+
+    --KeyBGHover2 : hsl(176, 100%, 54%);
+
+    --KeyBGHover3 : hsl(268, 47%, 31%);
+}
+
+.btn:hover{ background-color: var(--KeyBGHover3); }
+
+.btn-del:hover,.btn-reset:hover{ background-color: var(--KeyBGHover1); }
+
+.btn-toggle:hover,.btn-equal:hover{ background-color: var(--KeyBGHover2); }
+
+.btn:active{
+    transform: translate( 0,5px);
+}
+
+.theme-1 .btn-toggle{left: 5%;}
+.theme-2 .btn-toggle{left: 35%;}
+.theme-3 .btn-toggle{left: 70%;}
+

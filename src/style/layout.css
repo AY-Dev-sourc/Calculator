@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "League Spartan", sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+}
+#root{
+    width: inherit;
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 90%;
+    height: auto;
+    margin: auto;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.theme{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1em;
+}
+.theme-control{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4em;
+}
+.theme-numbers{
+    display: flex;
+    justify-content: space-between;
+    width: 4em;
+}
+.output{
+    padding: 1em;
+    margin: 1em 0;
+}
+.grid-btns{
+    display: grid;
+    grid-template: repeat(5,1fr)/repeat(4,1fr);
+    padding: 1em;
+    gap: 1em;
+    margin: 1em 0;
+}
+.btn-7{grid-area: 1/1/2/2;}
+.btn-8{grid-area: 1/2/2/3;}
+.btn-9{grid-area: 1/3/2/4;}
+.btn-del{grid-area: 1/4/2/5;}
+.btn-4{grid-area: 2/1/3/2;}
+.btn-5{grid-area: 2/2/3/3;}
+.btn-6{grid-area: 2/3/3/4;}
+.btn-plus{grid-area: 2/4/3/5;}
+.btn-1{grid-area: 3/1/4/2;}
+.btn-2{grid-area: 3/2/4/3;}
+.btn-3{grid-area: 3/3/4/4;}
+.btn-minus{grid-area: 3/4/4/5;}
+.btn-dot{grid-area: 4/1/5/2;}
+.btn-0{grid-area: 4/2/5/3;}
+.btn-divide{grid-area: 4/3/5/4;}
+.btn-multiply{grid-area: 4/4/5/5;}
+.btn-reset{grid-area: 5/1/6/3;}
+.btn-equal{grid-area: 5/3/6/5;}
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (min-width:50em) {
+    .container{
+        width: 85%;
+        max-width: 30em;
+        margin: auto;
+    }
+}
